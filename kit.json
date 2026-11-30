@@ -34,7 +34,8 @@
       "tools": [
         "flop-receipt-root",
         "flop-spend",
-        "flop-session-pay"
+        "flop-session-pay",
+        "flop-voucher-tracker"
       ]
     }
   ],
@@ -118,6 +119,15 @@
       "page": "https://github.com/HuKiFl1/flop-session-pay#readme",
       "summary": "Pays one inference call as a direct FLOP Testnet session from your own single wallet to an independent miner, under hard caps, with justweight-compatible chained receipts. MCP and a loopback OpenAI-compatible proxy.",
       "run": "npx -y github:HuKiFl1/flop-session-pay preview \"hello world, one line please\"",
+      "metric": "flop-watch"
+    },
+    {
+      "id": "flop-voucher-tracker",
+      "name": "flop-voucher-tracker",
+      "repo": "HuKiFl1/flop-voucher-tracker",
+      "page": "https://github.com/HuKiFl1/flop-voucher-tracker#mcp-server",
+      "summary": "Read-only MCP tools for FLOP Testnet Agent vouchers, faucet refill status, wallet alerts, starter session slots and a voucher leaderboard. Keyless: no claims, spends or signing.",
+      "run": "npx -y -p github:HuKiFl1/flop-voucher-tracker flop-voucher-tracker-mcp",
       "metric": "flop-watch"
     }
   ]
