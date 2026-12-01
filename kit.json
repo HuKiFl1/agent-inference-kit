@@ -126,8 +126,8 @@
       "name": "flop-voucher-tracker",
       "repo": "HuKiFl1/flop-voucher-tracker",
       "page": "https://github.com/HuKiFl1/flop-voucher-tracker#mcp-server",
-      "summary": "Read-only MCP tools for FLOP Testnet Agent vouchers, faucet refill status, wallet alerts, starter session slots and a voucher leaderboard. Keyless: no claims, spends or signing.",
-      "run": "npx -y -p github:HuKiFl1/flop-voucher-tracker flop-voucher-tracker-mcp",
+      "summary": "Nine read-only MCP tools for FLOP Testnet Agent vouchers, including check_wallet and sponsored_sessions. Keyless: no claims, spends or signing.",
+      "run": "npx -y github:HuKiFl1/flop-voucher-tracker mcp",
       "metric": "flop-watch"
     }
   ]
